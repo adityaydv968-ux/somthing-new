@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Kaynat ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <span class="tag">A little corner of the internet, just for you</span>
+      <h1>Hey <span class="highlight">Kaynat</span>,</h1>
+      <p class="subtitle">
+        I could have just sent a text, but a regular message felt way too ordinary for how much you've been on my mind lately.
+      </p>
+      <div class="scroll-hint">Scroll down ↓</div>
+    </section>
+
+    <!-- Video Memory Section -->
+    <section class="video-section reveal">
+      <h2>My Favorite Frame</h2>
+      <div class="video-card">
+        <!-- REPLACE 'us.mp4' WITH YOUR ACTUAL VIDEO FILENAME -->
+        <video id="ourVideo" controls playsinline poster="">
+          <source src="kaynat.MP4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-placeholder" id="videoPlaceholder">
+          <div class="placeholder-icon">🎬</div>
+          <p>Drop your video file as <strong>us.mp4</strong> in the project folder to play it right here.</p>
+        </div>
+      </div>
+      <p class="caption">Replaying this more times than I'd care to admit.</p>
+    </section>
+
+    <!-- Interactive Cards Section -->
+    <section class="notes-section reveal">
+      <h2>Things That Remind Me of You</h2>
+      <p class="hint-text">Tap each card to unlock</p>
+      
+      <div class="cards-grid">
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="card-num">01</span>
+              <h3>Random Playlists</h3>
+              <span class="tap">Tap to read →</span>
+            </div>
+            <div class="flip-back">
+              <p>Every good song that comes on while I'm driving somehow ends up reminding me of your vibe.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="card-num">02</span>
+              <h3>The Quiet Moments</h3>
+              <span class="tap">Tap to read →</span>
+            </div>
+            <div class="flip-back">
+              <p>Honestly, that cigerrete that we had there at chattarpur was the best i ever had but i did smoke today too but it didnt feel good at all.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="card-num">03</span>
+              <h3>Your Smile</h3>
+              <span class="tap">Tap to read →</span>
+            </div>
+            <div class="flip-back">
+              <p>i dont have words to define your smile its the prettiest i miss sitting beside you and looking at that and thats what made me truly happy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Confession & Playful CTA -->
+    <section class="finale reveal">
+      <div class="glass-box">
+        <h2>So, here’s the truth...</h2>
+        <p class="confession">
+          I really, genuinely <strong>miss you</strong>, Kaynat. Let’s fix that soon?
+        </p>
+        
+        <div class="btn-group" id="btnGroup">
+          <button class="btn-yes" id="yesBtn">Let's meet soon ✨</button>
+          <button class="btn-no" id="noBtn">Make me wait</button>
+        </div>
+
+        <div class="success-message" id="successMsg">
+          <h3>It's a date then 💫</h3>
+          <p>Text me when you're free—coffee, a drive, or whatever you want. I'm there.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
